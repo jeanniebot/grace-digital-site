@@ -1,0 +1,49 @@
+import Link from "next/link";
+import SiteShell from "@/components/SiteShell";
+
+export default function Home() {
+  return (
+    <SiteShell>
+      <main>
+        <section className="container py-20 md:py-28">
+          <p className="mb-4 text-sm uppercase tracking-[0.2em] text-[#c6a46a]">Premium Digital Laboratory</p>
+          <h1 className="max-w-4xl text-4xl leading-tight md:text-6xl">
+            Precision Digital Implant Solutions for Modern Practices
+          </h1>
+          <p className="mt-6 max-w-2xl text-lg text-[#c7ccd6]">
+            Grace Digital Implant Solutions delivers refined, fully digital implant and restorative workflows focused on fit, function, aesthetics, and consistency.
+          </p>
+          <div className="mt-8 flex flex-wrap gap-4">
+            <Link href="/contact" className="btn-primary">Request Partnership Info</Link>
+            <Link href="/scan-submission" className="btn-secondary">Submit a Case</Link>
+          </div>
+        </section>
+
+        <section className="container pb-20">
+          <h2 className="mb-8 text-3xl">Our Core Services</h2>
+          <div className="grid gap-5 md:grid-cols-3">
+            {[
+              {
+                title: "Digital Implant Solutions",
+                body: "A fully digital implant workflow for precision, speed, and predictable outcomes from planning through final restoration.",
+              },
+              {
+                title: "Digital Restorations",
+                body: "High-esthetic restorations with meticulous margin integrity, contacts, and occlusion for clinical confidence.",
+              },
+              {
+                title: "Clinical Workflow Consulting",
+                body: "Implementation support that helps practices reduce chairtime and improve consistency across complex cases.",
+              },
+            ].map((item) => (
+              <article key={item.title} className="card p-6">
+                <h3 className="text-2xl">{item.title}</h3>
+                <p className="mt-3 text-[#c7ccd6]">{item.body}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      </main>
+    </SiteShell>
+  );
+}
