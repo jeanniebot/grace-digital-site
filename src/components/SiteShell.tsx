@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 const nav = [
@@ -13,8 +14,8 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
     <>
       <header className="sticky top-0 z-20 border-b border-[#2a2f3a] bg-[#0f1115]/90 backdrop-blur">
         <div className="container flex items-center justify-between py-4">
-          <Link href="/" className="text-lg font-semibold tracking-wide">
-            Grace Digital Implant Solutions
+          <Link href="/" className="flex items-center gap-3 text-lg font-semibold tracking-wide">
+            <Image src="/brand/grace-mark.svg" alt="Grace Digital Implant Solutions" width={180} height={36} priority />
           </Link>
           <nav className="hidden gap-5 text-sm text-[#d5d8df] md:flex">
             {nav.map((item) => (

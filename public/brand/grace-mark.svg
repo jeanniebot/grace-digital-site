@@ -1,0 +1,6 @@
+<svg width="180" height="36" viewBox="0 0 180 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="34" height="34" rx="8" stroke="#C6A46A"/>
+  <path d="M12 24V12h7.5c3 0 5.5 2.4 5.5 5.4 0 3-2.5 5.4-5.5 5.4H15V24h-3Zm3-3.8h4.2c1.5 0 2.7-1.2 2.7-2.8s-1.2-2.8-2.7-2.8H15v5.6Z" fill="#F5F2EB"/>
+  <text x="46" y="15" fill="#F5F2EB" font-size="11" font-family="Inter, Arial, sans-serif" letter-spacing="1.6">GRACE DIGITAL</text>
+  <text x="46" y="29" fill="#B8BDC7" font-size="11" font-family="Inter, Arial, sans-serif" letter-spacing="1.4">IMPLANT SOLUTIONS</text>
+</svg>
