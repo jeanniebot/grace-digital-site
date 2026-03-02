@@ -21,8 +21,8 @@ export default function Home() {
 
           <div className="relative mt-10 overflow-hidden rounded-2xl border border-[#2a2f3a]">
             <Image
-              src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1800&q=80"
-              alt="Friendly dental team in a modern clinic"
+              src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=1800&q=80"
+              alt="Advanced dental lab equipment and digital workstation"
               width={1800}
               height={1100}
               className="h-auto w-full"
@@ -37,8 +37,8 @@ export default function Home() {
           <div className="mb-8 grid gap-5 md:grid-cols-2">
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.unsplash.com/photo-1588776814546-b5fcbf9c7b32?auto=format&fit=crop&w=1400&q=80"
-                alt="Dental lab precision work"
+                src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=1400&q=80"
+                alt="Dental CAD/CAM lab equipment"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
@@ -46,8 +46,8 @@ export default function Home() {
             </div>
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?auto=format&fit=crop&w=1400&q=80"
-                alt="Digital dentistry technology"
+                src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=1400&q=80"
+                alt="High-precision dental scanning and milling equipment"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
