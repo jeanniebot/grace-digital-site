@@ -21,8 +21,8 @@ export default function Home() {
 
           <div className="relative mt-10 overflow-hidden rounded-2xl border border-[#2a2f3a]">
             <Image
-              src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1800&q=80"
-              alt="Dental milling machine producing custom abutments"
+              src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1800&q=80"
+              alt="Close-up of dental implants and restorative components"
               width={1800}
               height={1100}
               className="h-auto w-full"
