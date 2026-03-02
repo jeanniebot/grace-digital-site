@@ -37,8 +37,8 @@ export default function Home() {
           <div className="mb-8 grid gap-5 md:grid-cols-2">
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://www.itero.com/sites/default/files/2024-02/hero-lumina.png"
-                alt="iTero Lumina intraoral scanner"
+                src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=80"
+                alt="Intraoral scanner used for digital impression capture"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
