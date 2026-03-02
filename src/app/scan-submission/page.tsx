@@ -15,10 +15,10 @@ export default function ScanSubmissionPage() {
 
         <div className="mt-8 overflow-hidden rounded-2xl border border-[#2a2f3a]">
           <Image
-            src="/brand/scan-workflow.svg"
-            alt="Digital scan workflow steps"
-            width={1200}
-            height={700}
+            src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=1600&q=80"
+            alt="Digital dental scan and treatment planning workflow"
+            width={1600}
+            height={1000}
             className="h-auto w-full"
           />
         </div>

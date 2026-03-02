@@ -8,10 +8,10 @@ export default function AboutPage() {
         <h1 className="text-4xl">About Grace</h1>
         <div className="card mt-8 overflow-hidden">
           <Image
-            src="/brand/team-studio.svg"
-            alt="Grace Digital team and studio"
-            width={1200}
-            height={800}
+            src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1600&q=80"
+            alt="Dental professionals collaborating in a modern clinical lab"
+            width={1600}
+            height={1000}
             className="h-auto w-full"
           />
           <div className="p-8">
