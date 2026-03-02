@@ -13,7 +13,7 @@ export default function ScanSubmissionPage() {
           Send digital implant and restorative case details directly to Grace Digital Implant Solutions. Use case IDs and patient initials only.
         </p>
 
-        <div className="mt-8 overflow-hidden rounded-2xl border border-[#2a2f3a]">
+        <div className="relative mt-8 overflow-hidden rounded-2xl border border-[#2a2f3a]">
           <Image
             src="https://images.unsplash.com/photo-1588776814546-b5fcbf9c7b32?auto=format&fit=crop&w=1600&q=80"
             alt="Clinician reviewing digital scan with patient-friendly approach"
@@ -21,6 +21,7 @@ export default function ScanSubmissionPage() {
             height={1000}
             className="h-auto w-full"
           />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0f1115]/42 via-transparent to-[#c6a46a]/10" />
         </div>
 
         <ScanIntakeForm />

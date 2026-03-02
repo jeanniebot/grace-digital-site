@@ -7,13 +7,16 @@ export default function AboutPage() {
       <main className="container py-16">
         <h1 className="text-4xl">About Grace</h1>
         <div className="card mt-8 overflow-hidden">
-          <Image
-            src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1600&q=80"
-            alt="Warm and welcoming dental team collaboration"
-            width={1600}
-            height={1000}
-            className="h-auto w-full"
-          />
+          <div className="relative">
+            <Image
+              src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1600&q=80"
+              alt="Warm and welcoming dental team collaboration"
+              width={1600}
+              height={1000}
+              className="h-auto w-full"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0f1115]/40 via-transparent to-[#c6a46a]/10" />
+          </div>
           <div className="p-8">
             <p className="text-lg text-[#d5dae3]">
               Grace Digital Implant Solutions is a premium digital dental laboratory based in Queens, New York.

@@ -19,7 +19,7 @@ export default function Home() {
             <Link href="/scan-submission" className="btn-secondary">Submit a Case</Link>
           </div>
 
-          <div className="mt-10 overflow-hidden rounded-2xl border border-[#2a2f3a]">
+          <div className="relative mt-10 overflow-hidden rounded-2xl border border-[#2a2f3a]">
             <Image
               src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1800&q=80"
               alt="Friendly dental team in a modern clinic"
@@ -28,6 +28,7 @@ export default function Home() {
               className="h-auto w-full"
               priority
             />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0f1115]/45 via-transparent to-[#c6a46a]/12" />
           </div>
         </section>
 
