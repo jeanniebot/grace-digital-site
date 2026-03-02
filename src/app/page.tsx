@@ -37,8 +37,8 @@ export default function Home() {
           <div className="mb-8 grid gap-5 md:grid-cols-2">
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.unsplash.com/photo-1606206873764-fd15e242df52?auto=format&fit=crop&w=1400&q=80"
-                alt="Dentist using an intraoral scanner for digital impressions"
+                src="https://www.itero.com/sites/default/files/2024-02/hero-lumina.png"
+                alt="iTero Lumina intraoral scanner"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
@@ -46,8 +46,8 @@ export default function Home() {
             </div>
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1400&q=80"
-                alt="Implant crown components prepared for screw-retained restoration"
+                src="https://images.unsplash.com/photo-1606265752439-1f18756aa5fc?auto=format&fit=crop&w=1400&q=80"
+                alt="Dental implant crown restoration"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
