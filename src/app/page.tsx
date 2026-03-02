@@ -46,8 +46,8 @@ export default function Home() {
             </div>
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.unsplash.com/photo-1606265752439-1f18756aa5fc?auto=format&fit=crop&w=1400&q=80"
-                alt="Dental implant crown restoration"
+                src="https://images.unsplash.com/photo-1593022356769-11f762e25ed9?auto=format&fit=crop&w=1400&q=80"
+                alt="Dental implants prepared for restorative treatment"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
