@@ -33,6 +33,26 @@ export default function Home() {
 
         <section className="container pb-20">
           <h2 className="mb-8 text-3xl">Our Core Services</h2>
+          <div className="mb-8 grid gap-5 md:grid-cols-2">
+            <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
+              <Image
+                src="https://images.unsplash.com/photo-1588776814546-b5fcbf9c7b32?auto=format&fit=crop&w=1400&q=80"
+                alt="Dental lab precision work"
+                width={1400}
+                height={900}
+                className="h-64 w-full object-cover opacity-90"
+              />
+            </div>
+            <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
+              <Image
+                src="https://images.unsplash.com/photo-1666214280391-8ff5bd3c0bf0?auto=format&fit=crop&w=1400&q=80"
+                alt="Digital dentistry technology"
+                width={1400}
+                height={900}
+                className="h-64 w-full object-cover opacity-90"
+              />
+            </div>
+          </div>
           <div className="grid gap-5 md:grid-cols-3">
             {[
               {
