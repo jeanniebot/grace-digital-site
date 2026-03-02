@@ -15,8 +15,8 @@ export default function ScanSubmissionPage() {
 
         <div className="relative mt-8 overflow-hidden rounded-2xl border border-[#2a2f3a]">
           <Image
-            src="https://images.pexels.com/photos/6627559/pexels-photo-6627559.jpeg?auto=compress&cs=tinysrgb&w=1600"
-            alt="Dentist performing an intraoral scan on a patient"
+            src="https://images.pexels.com/photos/3779711/pexels-photo-3779711.jpeg?auto=compress&cs=tinysrgb&w=1600"
+            alt="Smiling people with bright, healthy teeth"
             width={1600}
             height={1000}
             className="h-auto w-full"
