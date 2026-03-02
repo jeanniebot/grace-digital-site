@@ -37,8 +37,8 @@ export default function Home() {
           <div className="mb-8 grid gap-5 md:grid-cols-2">
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=1400&q=80"
-                alt="Dental CAD/CAM lab equipment"
+                src="https://images.pexels.com/photos/6627561/pexels-photo-6627561.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                alt="Intraoral scanner used in digital dentistry workflow"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
@@ -46,8 +46,8 @@ export default function Home() {
             </div>
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=1400&q=80"
-                alt="High-precision dental scanning and milling equipment"
+                src="https://images.pexels.com/photos/6528908/pexels-photo-6528908.jpeg?auto=compress&cs=tinysrgb&w=1400"
+                alt="Screw-retained implant crown and prosthetic components"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
