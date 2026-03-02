@@ -1,3 +1,4 @@
+import Image from "next/image";
 import SiteShell from "@/components/SiteShell";
 import ScanIntakeForm from "@/components/ScanIntakeForm";
 
@@ -11,6 +12,16 @@ export default function ScanSubmissionPage() {
         <p className="mt-4 max-w-3xl text-[#c7ccd6]">
           Send digital implant and restorative case details directly to Grace Digital Implant Solutions. Use case IDs and patient initials only.
         </p>
+
+        <div className="mt-8 overflow-hidden rounded-2xl border border-[#2a2f3a]">
+          <Image
+            src="/brand/scan-workflow.svg"
+            alt="Digital scan workflow steps"
+            width={1200}
+            height={700}
+            className="h-auto w-full"
+          />
+        </div>
 
         <ScanIntakeForm />
 

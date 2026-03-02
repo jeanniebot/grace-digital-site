@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import SiteShell from "@/components/SiteShell";
 
@@ -16,6 +17,17 @@ export default function Home() {
           <div className="mt-8 flex flex-wrap gap-4">
             <Link href="/contact" className="btn-primary">Request Partnership Info</Link>
             <Link href="/scan-submission" className="btn-secondary">Submit a Case</Link>
+          </div>
+
+          <div className="mt-10 overflow-hidden rounded-2xl border border-[#2a2f3a]">
+            <Image
+              src="/brand/lab-hero.svg"
+              alt="Grace digital implant laboratory workflow"
+              width={1600}
+              height={900}
+              className="h-auto w-full"
+              priority
+            />
           </div>
         </section>
 
