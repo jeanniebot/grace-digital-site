@@ -21,8 +21,8 @@ export default function Home() {
 
           <div className="relative mt-10 overflow-hidden rounded-2xl border border-[#2a2f3a]">
             <Image
-              src="https://images.pexels.com/photos/305568/pexels-photo-305568.jpeg?auto=compress&cs=tinysrgb&w=1800"
-              alt="Dental milling machine in a modern digital lab"
+              src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1800&q=80"
+              alt="Dental milling machine in a modern lab"
               width={1800}
               height={1100}
               className="h-auto w-full"
@@ -37,8 +37,8 @@ export default function Home() {
           <div className="mb-8 grid gap-5 md:grid-cols-2">
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.pexels.com/photos/3881454/pexels-photo-3881454.jpeg?auto=compress&cs=tinysrgb&w=1400"
-                alt="CAD CAM dental milling equipment"
+                src="https://images.unsplash.com/photo-1581092921461-7d65ca45f2c8?auto=format&fit=crop&w=1400&q=80"
+                alt="CAD/CAM dental milling unit"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
@@ -46,8 +46,8 @@ export default function Home() {
             </div>
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.pexels.com/photos/4269695/pexels-photo-4269695.jpeg?auto=compress&cs=tinysrgb&w=1400"
-                alt="Dental lab milling and fabrication workflow"
+                src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=1400&q=80"
+                alt="Dental milling and fabrication workflow"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
