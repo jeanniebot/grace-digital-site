@@ -37,8 +37,8 @@ export default function Home() {
           <div className="mb-8 grid gap-5 md:grid-cols-2">
             <div className="overflow-hidden rounded-2xl border border-[#2a2f3a]">
               <Image
-                src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?auto=format&fit=crop&w=1400&q=80"
-                alt="Dental implant planning on digital workstation"
+                src="https://images.unsplash.com/photo-1588776813677-77fa8a59f5b8?auto=format&fit=crop&w=1400&q=80"
+                alt="3D dental implant planning and guided surgery workflow"
                 width={1400}
                 height={900}
                 className="h-64 w-full object-cover opacity-90"
