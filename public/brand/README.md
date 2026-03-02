@@ -6,4 +6,8 @@ Drop your real files here and replace references in code:
 - `team.jpg` (recommended 1800x1200)
 - `logo.svg` (official Grace logo)
 
-Current build includes a temporary brand mark at `grace-mark.svg`.
+Current build includes temporary G-mark options:
+- `grace-mark.svg` (default)
+- `grace-mark-minimal.svg`
+- `grace-mark-serif.svg`
+- `grace-mark-geometric.svg`
