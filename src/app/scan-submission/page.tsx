@@ -15,8 +15,8 @@ export default function ScanSubmissionPage() {
 
         <div className="mt-8 overflow-hidden rounded-2xl border border-[#2a2f3a]">
           <Image
-            src="https://images.unsplash.com/photo-1571772996211-2f02c9727629?auto=format&fit=crop&w=1600&q=80"
-            alt="Digital dental scan and treatment planning workflow"
+            src="https://images.unsplash.com/photo-1588776814546-b5fcbf9c7b32?auto=format&fit=crop&w=1600&q=80"
+            alt="Clinician reviewing digital scan with patient-friendly approach"
             width={1600}
             height={1000}
             className="h-auto w-full"

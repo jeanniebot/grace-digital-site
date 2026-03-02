@@ -21,8 +21,8 @@ export default function Home() {
 
           <div className="mt-10 overflow-hidden rounded-2xl border border-[#2a2f3a]">
             <Image
-              src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=1800&q=80"
-              alt="Premium dental laboratory workflow"
+              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1800&q=80"
+              alt="Friendly dental team in a modern clinic"
               width={1800}
               height={1100}
               className="h-auto w-full"
