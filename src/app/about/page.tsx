@@ -9,8 +9,8 @@ export default function AboutPage() {
         <div className="card mt-8 overflow-hidden">
           <div className="relative">
             <Image
-              src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80"
-              alt="Dental milling machine and lab technician"
+              src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?auto=format&fit=crop&w=1600&q=80"
+              alt="Modern dental laboratory collaboration"
               width={1600}
               height={1000}
               className="h-auto w-full"
